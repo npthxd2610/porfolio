@@ -1,0 +1,130 @@
+{
+  "adminPassword": "admin",
+  "theme": {
+    "primaryColor": "#a8c7fa",
+    "syncWithSpotify": true,
+    "fontFamily": "Inter",
+    "backgroundUrl": "",
+    "backgroundOverlay": "rgba(0,0,0,0)",
+    "backgroundStyle": "particles",
+    "cursorStyle": "none",
+    "cardStyle": "glass",
+    "nameAnimation": "typewriter",
+    "glassmorphism": false,
+    "infoAlignment": "row"
+  },
+  "layout": {
+    "showProfile": true,
+    "showDiscord": true,
+    "showProjects": false,
+    "showPlaylist": true,
+    "showClickToEnter": false,
+    "showThemeToggle": false,
+    "showTechStack": false,
+    "cardOrder": [
+      "profile",
+      "discord",
+      "projects",
+      "playlist",
+      "customCards"
+    ],
+    "cardLayouts": [
+      {
+        "id": "profile",
+        "colSpan": 12,
+        "rowSpan": 1
+      },
+      {
+        "id": "discord",
+        "colSpan": 6,
+        "rowSpan": 1
+      },
+      {
+        "id": "projects",
+        "colSpan": 6,
+        "rowSpan": 1
+      },
+      {
+        "id": "playlist",
+        "colSpan": 6,
+        "rowSpan": 1
+      },
+      {
+        "id": "customCards",
+        "colSpan": 4,
+        "rowSpan": 1
+      }
+    ]
+  },
+  "profile": {
+    "name": "npthxd",
+    "displayName": "gay",
+    "avatarUrl": "",
+    "discordId": "880749839007248464",
+    "badgeText": "UIT STUDENT",
+    "bio1": "2nd Year UIT Student.",
+    "bio2": "Passionate about web dev."
+  },
+  "techStack": [
+    {
+      "id": "react",
+      "name": "React",
+      "icon": "SiReact",
+      "color": "#61DAFB"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "color": "#3178C6"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "SiNextdotjs",
+      "color": "var(--m3-on-surface)"
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind",
+      "icon": "SiTailwindcss",
+      "color": "#06B6D4"
+    }
+  ],
+  "socials": [],
+  "projects": [
+    {
+      "name": "zyo-clone",
+      "desc": "A premium bio link site",
+      "iconType": "Code2",
+      "href": "https://github.com/npthxd/zyo-clone"
+    },
+    {
+      "name": "CLI Tool",
+      "desc": "Rust based dev tool",
+      "iconType": "MonitorPlay",
+      "href": "https://github.com/npthxd/cli-tool"
+    },
+    {
+      "name": "Design System",
+      "desc": "UI Kit for React",
+      "iconType": "Paintbrush",
+      "href": "https://github.com/npthxd/design-system"
+    }
+  ],
+  "customCards": [],
+  "playlist": [
+    {
+      "id": "TH_C_N_NG.mp3",
+      "name": "TH_C_N_NG",
+      "url": "/music/TH_C_N_NG.mp3"
+    }
+  ],
+  "toggles": {
+    "likeSystem": false,
+    "largeLinks": false,
+    "expandBio": false,
+    "monochromeIcons": false,
+    "volumeControl": true
+  }
+}
